@@ -1,4 +1,4 @@
-# This page explains basic required setup for development.
+# This page explains the required setup for the development.
 
 ## Bower:
 We use bower for handling of our dependencies. It must be install in order that further steps work. (Note: It requires node and npm installed).
